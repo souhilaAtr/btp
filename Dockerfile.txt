@@ -1,0 +1,15 @@
+# 1) On part de l'image officielle Nginx légère
+FROM nginx:alpine
+
+# 2) On supprime la page d'accueil par défaut de Nginx (optionnel)
+RUN rm -rf /usr/share/nginx/html/*
+
+# 3) On copie les fichiers du projet dans le dossier web de Nginx
+COPY . /usr/share/nginx/html
+
+# 4) On expose le port 80 du conteneur (port HTTP)
+EXPOSE 80
+
+# 5) Pas besoin de CMD :
+#    l'image nginx:alpine définit déjà :
+#    CMD ["nginx", "-g", "daemon off;"]

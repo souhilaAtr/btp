@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ProBTP Construction - Bâtiment & Travaux Publics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="logo">Pro<span>BTP</span></div>
+        <nav class="nav">
+            <a href="#accueil">Accueil</a>
+            <a href="#services">Services</a>
+            <a href="#projets">Réalisations</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Votre partenaire de confiance dans le BTP</h1>
+            <p>
+                Construction, rénovation, génie civil et projets clés en main pour les professionnels et les
+                particuliers.
+            </p>
+            <button id="btnDevis" class="btn-primary">Demander un devis</button>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <h2>Nos services</h2>
+        <div class="cards">
+            <article class="card">
+                <h3>Construction neuve</h3>
+                <p>Immeubles, maisons, bâtiments industriels, respect des normes RT et des délais.</p>
+            </article>
+            <article class="card">
+                <h3>Rénovation</h3>
+                <p>Rénovation énergétique, réhabilitation de bâtiments anciens, mise aux normes.</p>
+            </article>
+            <article class="card">
+                <h3>Génie civil</h3>
+                <p>VRD, voiries, réseaux, ouvrages d’art, projets d’infrastructure publics et privés.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="projets" class="section section-alt">
+        <h2>Réalisations récentes</h2>
+        <div class="projects">
+            <div class="project">
+                <h3>Résidence Les Jardins</h3>
+                <p>Construction d’un ensemble de 40 logements, livraison 2024.</p>
+            </div>
+            <div class="project">
+                <h3>Réhabilitation Hôtel de Ville</h3>
+                <p>Rénovation complète d’un bâtiment historique en centre-ville.</p>
+            </div>
+            <div class="project">
+                <h3>Zone d’activités Nord</h3>
+                <p>Aménagement de 10 000 m² de voiries et réseaux divers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contactez-nous</h2>
+        <p>Laissez-nous un message, notre équipe vous répond sous 24 à 48h.</p>
+        <form id="contactForm" class="contact-form">
+            <div class="form-group">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Envoyer</button>
+            <p id="formMessage" class="form-message"></p>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 ProBTP Construction - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
